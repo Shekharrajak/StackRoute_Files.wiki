@@ -7,3 +7,10 @@ Imp links
 MVN : 
 
 [http://www.vogella.com/tutorials/ApacheMaven/article.html#maven_overview](http://www.vogella.com/tutorials/ApacheMaven/article.html#maven_overview)
+
+
+debug in mvn 
+
+```
+mvn exec:exec -Dexec.executable="java" -Dexec.args="-classpath %classpath -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=1044 com.mycompany.app.App"
+```
