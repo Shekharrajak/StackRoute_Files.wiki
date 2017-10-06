@@ -29,3 +29,7 @@ mvn archetype:generate -DgroupId=com.vogella.build.maven.java \
 log4j properties : 
 
 [https://www.mkyong.com/logging/log4j-log4j-properties-examples/](https://www.mkyong.com/logging/log4j-log4j-properties-examples/)
+
+logger in 2.x.x 
+
+[https://logging.apache.org/log4j/2.x/](https://logging.apache.org/log4j/2.x/)
