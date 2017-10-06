@@ -24,3 +24,8 @@ mvn archetype:generate -DgroupId=com.vogella.build.maven.java \
 -DinteractiveMode=false
 
 ```
+
+
+log4j properties : 
+
+[https://www.mkyong.com/logging/log4j-log4j-properties-examples/](https://www.mkyong.com/logging/log4j-log4j-properties-examples/)
