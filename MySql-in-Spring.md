@@ -4,4 +4,10 @@ Using docker : [https://hub.docker.com/r/mysql/mysql-server/](https://hub.docker
 
 [https://hub.docker.com/_/mysql/](https://hub.docker.com/_/mysql/)
 
-[https://dev.mysql.com/downloads/file/?id=472914](https://dev.mysql.com/downloads/file/?id=472914)
+[https://dev.mysql.com/downloads/file/?id=472914](https://dev.mysql.com/downloads/file/?id=472914
+
+
+```
+sudo mysql -u root -p
+
+```
