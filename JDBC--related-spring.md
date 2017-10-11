@@ -1,0 +1,1 @@
+[https://www.mkyong.com/spring/spring-named-parameters-examples-in-simplejdbctemplate/](https://www.mkyong.com/spring/spring-named-parameters-examples-in-simplejdbctemplate/)
